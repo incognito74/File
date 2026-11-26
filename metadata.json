@@ -1,0 +1,6 @@
+{
+  "name": "SEO File Vault",
+  "description": "Simple web viewer and downloader for Describe Only SEO Setup HTML files.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
