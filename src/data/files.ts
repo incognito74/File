@@ -47,22 +47,22 @@ export const SEO_HTML_FILES: HtmlFileDescriptor[] = [
   {
     id: 'batch-3',
     rangeLabel: '21–30',
-    title: '21–30 Posts | Describe Only SEO Setup (2027)',
+    title: '21–30 Posts | Describe Only SEO Setup',
     subtitle: 'AI engineering stack: RAG, Vector DB, Multimodal, Fine-Tuning, LLMs',
     fileName: '21-30_Describe_Only_SEO_Setup_ac38996a.html',
-    downloadName: '21-30_Describe_Only_SEO_Setup_2027.html',
+    downloadName: '21-30_Describe_Only_SEO_Setup.html',
     url: '/assets/aistudio/21-30_Describe_Only_SEO_Setup_ac38996a.html',
-    edition: '2027 AI Focused',
+    edition: 'AI Focused',
   },
   {
     id: 'batch-4',
     rangeLabel: '31–40',
-    title: '31–40 Posts | Describe Only SEO Setup (2027)',
+    title: '31–40 Posts | Describe Only SEO Setup',
     subtitle: 'Practical web & AI concepts: Webhooks, OAuth, JWT, Caching, Embeddings',
     fileName: '31-40_Describe_Only_SEO_Setup_a438301b.html',
-    downloadName: '31-40_Describe_Only_SEO_Setup_2027.html',
+    downloadName: '31-40_Describe_Only_SEO_Setup.html',
     url: '/assets/aistudio/31-40_Describe_Only_SEO_Setup_a438301b.html',
-    edition: '2027 High Intent',
+    edition: 'High Intent',
   },
 ];
 
